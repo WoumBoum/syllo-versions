@@ -6,7 +6,7 @@
 you're on, and the answer appears right above your notes. Syllo also reads passages aloud, math formulas included, said in
 words the way a tutor would.
 
-👉 **Video, plans and account: https://syllo-edu.app/en/**
+👉 **Plans and account: https://syllo-edu.app/en/**
 
 This repository only holds the installers. The links below always point to the latest version.
 Syllo works with a subscription (see [pricing](https://syllo-edu.app/en/#pricing)).
