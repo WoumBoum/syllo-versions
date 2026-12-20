@@ -1,4 +1,28 @@
-# Syllo Edu — téléchargements
+# Syllo Edu — downloads · téléchargements
+
+**English** · [Français](#français)
+
+**[Syllo Edu](https://syllo-edu.app)** is a PDF reader with a voice AI tutor for studying: ask your question out loud about the page
+you're on, and the answer appears right above your notes. Syllo also reads passages aloud, math formulas included, said in
+words the way a tutor would.
+
+> **English is coming with the next version.** Version 0.9.9, the current download, and the website are still in French.
+
+👉 **Video, plans and account: https://syllo-edu.app**
+
+This repository only holds the installers. The links below always point to the latest version.
+Syllo works with a subscription (see [pricing](https://syllo-edu.app/#tarifs)).
+
+- **Windows**: [`Syllo-Setup.exe`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-Setup.exe)
+- **Mac with Apple silicon**: [`Syllo-mac-arm64.dmg`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-mac-arm64.dmg)
+- **Intel Mac**: [`Syllo-mac-x64.dmg`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-mac-x64.dmg)
+- **Linux**: [`Syllo.deb`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo.deb) (or the [AppImage](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo.AppImage))
+
+Instagram, TikTok and YouTube: **@syllo_edu**
+
+---
+
+## Français
 
 **[Syllo Edu](https://syllo-edu.app)** est un lecteur PDF avec un tuteur IA vocal pour réviser ses cours :
 tu poses ta question à voix haute sur ta page, la réponse arrive au-dessus de ton cours, et Syllo te lit un passage
@@ -6,15 +30,15 @@ tu poses ta question à voix haute sur ta page, la réponse arrive au-dessus de 
 
 👉 **Présentation vidéo, abonnements et compte : https://syllo-edu.app**
 
-Ce dépôt ne contient que les versions à installer : choisis la dernière dans « Releases ».
+Ce dépôt ne contient que les versions à installer. Les liens ci-dessous mènent toujours à la dernière.
 Syllo s'utilise avec un abonnement (les tarifs sont sur [le site](https://syllo-edu.app/#tarifs)).
 
-- **Windows** : `Syllo-Setup-…exe`
-- **Mac avec puce Apple** : le fichier `arm64.dmg`
-- **Mac Intel** : le fichier `x64.dmg`
-- **Linux** : le fichier `.deb` (ou l’AppImage)
+- **Windows** : [`Syllo-Setup.exe`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-Setup.exe)
+- **Mac avec puce Apple** : [`Syllo-mac-arm64.dmg`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-mac-arm64.dmg)
+- **Mac Intel** : [`Syllo-mac-x64.dmg`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-mac-x64.dmg)
+- **Linux** : [`Syllo.deb`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo.deb) (ou l’[AppImage](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo.AppImage))
 
-## Guides pour réviser
+### Guides pour réviser
 
 - [Réviser avec ChatGPT : se faire interroger plutôt que résumer](https://syllo-edu.app/reviser-avec-chatgpt)
 - [Poser des questions à une IA sur son cours en PDF](https://syllo-edu.app/poser-des-questions-sur-un-pdf)
