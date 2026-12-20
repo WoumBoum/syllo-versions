@@ -2,21 +2,37 @@
 
 **English** · [Français](#français)
 
-**[Syllo Edu](https://syllo-edu.app)** is a PDF reader with a voice AI tutor for studying: ask your question out loud about the page
+**[Syllo Edu](https://syllo-edu.app/en/)** is a PDF reader with a voice AI tutor for studying: ask your question out loud about the page
 you're on, and the answer appears right above your notes. Syllo also reads passages aloud, math formulas included, said in
 words the way a tutor would.
 
-> **English is coming with the next version.** Version 0.9.9, the current download, and the website are still in French.
-
-👉 **Video, plans and account: https://syllo-edu.app**
+👉 **Video, plans and account: https://syllo-edu.app/en/**
 
 This repository only holds the installers. The links below always point to the latest version.
-Syllo works with a subscription (see [pricing](https://syllo-edu.app/#tarifs)).
+Syllo works with a subscription (see [pricing](https://syllo-edu.app/en/#pricing)).
 
 - **Windows**: [`Syllo-Setup.exe`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-Setup.exe)
 - **Mac with Apple silicon**: [`Syllo-mac-arm64.dmg`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-mac-arm64.dmg)
 - **Intel Mac**: [`Syllo-mac-x64.dmg`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo-mac-x64.dmg)
 - **Linux**: [`Syllo.deb`](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo.deb) (or the [AppImage](https://github.com/WoumBoum/syllo-versions/releases/latest/download/Syllo.AppImage))
+
+### Study guides
+
+- [Study with ChatGPT: get quizzed, not summarized](https://syllo-edu.app/en/study-with-chatgpt)
+- [Ask an AI questions about your PDF notes](https://syllo-edu.app/en/ask-questions-about-a-pdf)
+- [Which AI is best for studying? A 2026 comparison](https://syllo-edu.app/en/best-ai-for-studying)
+- [Talk to an AI to study: the out-loud method](https://syllo-edu.app/en/talk-to-an-ai-to-study)
+- [Read a PDF aloud: free options and how to learn from it](https://syllo-edu.app/en/read-a-pdf-aloud)
+- [Math formulas read aloud: have them read, say them right](https://syllo-edu.app/en/math-formulas-read-aloud)
+- [Stay focused while reading your notes, without zoning out](https://syllo-edu.app/en/stay-focused-while-reading)
+- [Dyslexia in college: accommodations and reading tools](https://syllo-edu.app/en/dyslexia-in-college)
+- [How to study a course: what research says works](https://syllo-edu.app/en/how-to-study)
+- [Understand a math course on your own: step by step](https://syllo-edu.app/en/understand-a-math-course)
+- [Understand a physics course: formulas and problems](https://syllo-edu.app/en/understand-a-physics-course)
+- [How to read a scientific paper: a method for undergrads](https://syllo-edu.app/en/read-a-scientific-paper)
+- [An affordable tutor alternative: free help to try first](https://syllo-edu.app/en/affordable-tutor-alternative)
+
+All guides: https://syllo-edu.app/en/guides
 
 Instagram, TikTok and YouTube: **@syllo_edu**
 
